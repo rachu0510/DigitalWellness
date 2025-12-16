@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise & Fitness - Digital Health & Wellness Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏃‍♂️</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">🌿 Wellness Guide</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html">Home</a></li>
+                <li class="nav-item"><a href="exercise.html" class="active">Exercise</a></li>
+                <li class="nav-item"><a href="yoga.html">Yoga</a></li>
+                <li class="nav-item"><a href="food.html">Healthy Food</a></li>
+                <li class="nav-item"><a href="meditation.html">Meditation</a></li>
+                <li class="nav-item"><a href="tips.html">Daily Tips</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="page-title">Exercise & Fitness</h1>
+                <p class="page-subtitle">Strengthen your body, energize your mind, and boost your overall wellness through dynamic movement and purposeful exercise.</p>
+                <div class="fitness-visual">
+                    <div class="exercise-icon pulse">
+                        <div class="dumbbell-icon"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercise Categories -->
+    <section class="exercise-categories section">
+        <div class="container">
+            <h2 class="section-title">Choose Your Workout Style</h2>
+            <p class="section-description">
+                Discover diverse exercise routines designed to fit your fitness level and lifestyle. 
+                Each category offers unique benefits for your physical and mental wellbeing.
+            </p>
+
+            <div class="exercise-grid grid grid-3">
+                <!-- Cardio Exercises -->
+                <div class="exercise-category card">
+                    <div class="category-header">
+                        <div class="category-icon cardio-icon">
+                            <div class="heart-beat"></div>
+                        </div>
+                        <h3>Cardio & Endurance</h3>
+                        <p class="category-description">Boost heart health and stamina</p>
+                    </div>
+                    
+                    <div class="exercise-list">
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Running</h4>
+                                <p>Build endurance and cardiovascular strength</p>
+                                <span class="duration">20-45 min</span>
+                            </div>
+                            <div class="intensity-badge high">High</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Cycling</h4>
+                                <p>Low-impact cardio for all fitness levels</p>
+                                <span class="duration">30-60 min</span>
+                            </div>
+                            <div class="intensity-badge medium">Medium</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Dancing</h4>
+                                <p>Fun cardio that lifts your mood</p>
+                                <span class="duration">15-45 min</span>
+                            </div>
+                            <div class="intensity-badge medium">Medium</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Swimming</h4>
+                                <p>Full-body low-impact workout</p>
+                                <span class="duration">30-60 min</span>
+                            </div>
+                            <div class="intensity-badge high">High</div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-benefits">
+                        <h5>Benefits:</h5>
+                        <ul>
+                            <li>Improved heart health</li>
+                            <li>Enhanced stamina</li>
+                            <li>Better mood</li>
+                            <li>Weight management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Strength Training -->
+                <div class="exercise-category card">
+                    <div class="category-header">
+                        <div class="category-icon strength-icon">
+                            <div class="muscle-flex"></div>
+                        </div>
+                        <h3>Strength Training</h3>
+                        <p class="category-description">Build muscle and bone density</p>
+                    </div>
+                    
+                    <div class="exercise-list">
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Push-ups</h4>
+                                <p>Upper body and core strengthening</p>
+                                <span class="duration">3 sets × 8-15 reps</span>
+                            </div>
+                            <div class="intensity-badge medium">Medium</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Squats</h4>
+                                <p>Lower body power and stability</p>
+                                <span class="duration">3 sets × 10-20 reps</span>
+                            </div>
+                            <div class="intensity-badge medium">Medium</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Planks</h4>
+                                <p>Core strength and stability</p>
+                                <span class="duration">3 sets × 30-60 sec</span>
+                            </div>
+                            <div class="intensity-badge low">Low</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Deadlifts</h4>
+                                <p>Full-body functional strength</p>
+                                <span class="duration">3 sets × 6-12 reps</span>
+                            </div>
+                            <div class="intensity-badge high">High</div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-benefits">
+                        <h5>Benefits:</h5>
+                        <ul>
+                            <li>Increased muscle mass</li>
+                            <li>Better bone density</li>
+                            <li>Improved metabolism</li>
+                            <li>Enhanced posture</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Flexibility & Stretching -->
+                <div class="exercise-category card">
+                    <div class="category-header">
+                        <div class="category-icon flexibility-icon">
+                            <div class="stretch-pose"></div>
+                        </div>
+                        <h3>Flexibility & Mobility</h3>
+                        <p class="category-description">Improve range of motion and recovery</p>
+                    </div>
+                    
+                    <div class="exercise-list">
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Dynamic Stretching</h4>
+                                <p>Active warm-up movements</p>
+                                <span class="duration">5-10 min</span>
+                            </div>
+                            <div class="intensity-badge low">Low</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Static Stretching</h4>
+                                <p>Hold stretches for deep release</p>
+                                <span class="duration">10-20 min</span>
+                            </div>
+                            <div class="intensity-badge low">Low</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Foam Rolling</h4>
+                                <p>Myofascial release and recovery</p>
+                                <span class="duration">10-15 min</span>
+                            </div>
+                            <div class="intensity-badge low">Low</div>
+                        </div>
+                        
+                        <div class="exercise-item">
+                            <div class="exercise-info">
+                                <h4>Pilates</h4>
+                                <p>Core-focused flexibility training</p>
+                                <span class="duration">30-60 min</span>
+                            </div>
+                            <div class="intensity-badge medium">Medium</div>
+                        </div>
+                    </div>
+                    
+                    <div class="category-benefits">
+                        <h5>Benefits:</h5>
+                        <ul>
+                            <li>Increased flexibility</li>
+                            <li>Better mobility</li>
+                            <li>Reduced injury risk</li>
+                            <li>Faster recovery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercise Tips Section -->
+    <section class="exercise-tips section">
+        <div class="container">
+            <h2 class="section-title">Essential Exercise Tips</h2>
+            
+            <!-- Pure CSS Accordion -->
+            <div class="tips-accordion">
+                <div class="accordion-item">
+                    <input type="radio" name="accordion" id="tip1" checked>
+                    <label for="tip1" class="accordion-header">
+                        <span>🎯 Getting Started</span>
+                        <div class="accordion-arrow"></div>
+                    </label>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <p><strong>Start Small:</strong> Begin with 15-20 minute sessions, 3 times per week. Consistency beats intensity when building a sustainable routine.</p>
+                            <p><strong>Listen to Your Body:</strong> Rest days are just as important as workout days. Allow your muscles time to recover and grow stronger.</p>
+                            <p><strong>Set Realistic Goals:</strong> Focus on progress, not perfection. Celebrate small victories along your fitness journey.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="radio" name="accordion" id="tip2">
+                    <label for="tip2" class="accordion-header">
+                        <span>⚡ Maximizing Results</span>
+                        <div class="accordion-arrow"></div>
+                    </label>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <p><strong>Progressive Overload:</strong> Gradually increase intensity, duration, or resistance to continue challenging your body.</p>
+                            <p><strong>Compound Movements:</strong> Focus on exercises that work multiple muscle groups simultaneously for efficiency.</p>
+                            <p><strong>Mind-Muscle Connection:</strong> Pay attention to form and really feel the muscles you're working for better results.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="radio" name="accordion" id="tip3">
+                    <label for="tip3" class="accordion-header">
+                        <span>🛡️ Staying Safe</span>
+                        <div class="accordion-arrow"></div>
+                    </label>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <p><strong>Proper Form First:</strong> Master the technique before adding weight or increasing intensity.</p>
+                            <p><strong>Warm Up & Cool Down:</strong> Always begin with a warm-up and end with stretching to prevent injury.</p>
+                            <p><strong>Stay Hydrated:</strong> Drink water before, during, and after your workout to maintain performance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <input type="radio" name="accordion" id="tip4">
+                    <label for="tip4" class="accordion-header">
+                        <span>🔄 Building Habits</span>
+                        <div class="accordion-arrow"></div>
+                    </label>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <p><strong>Schedule It:</strong> Treat workouts like important appointments. Block time in your calendar.</p>
+                            <p><strong>Find Joy:</strong> Choose activities you enjoy. Exercise shouldn't feel like punishment.</p>
+                            <p><strong>Track Progress:</strong> Keep a simple log of your workouts to see how far you've come.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Routine Suggestion -->
+    <section class="weekly-routine section">
+        <div class="container">
+            <h2 class="section-title">Sample Weekly Routine</h2>
+            <p class="section-description">A balanced approach to fitness that includes all exercise types</p>
+            
+            <div class="routine-calendar">
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Monday</h4>
+                        <span class="day-focus">Upper Body Strength</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Push-ups: 3 × 8-12</p>
+                        <p>• Rows: 3 × 10-15</p>
+                        <p>• Plank: 3 × 30-45s</p>
+                    </div>
+                    <div class="day-duration">45 minutes</div>
+                </div>
+
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Tuesday</h4>
+                        <span class="day-focus">Cardio</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Brisk walking</p>
+                        <p>• Or cycling</p>
+                        <p>• Or dancing</p>
+                    </div>
+                    <div class="day-duration">30 minutes</div>
+                </div>
+
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Wednesday</h4>
+                        <span class="day-focus">Lower Body Strength</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Squats: 3 × 12-20</p>
+                        <p>• Lunges: 3 × 8-12 each</p>
+                        <p>• Glute bridges: 3 × 15</p>
+                    </div>
+                    <div class="day-duration">40 minutes</div>
+                </div>
+
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Thursday</h4>
+                        <span class="day-focus">Active Recovery</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Gentle stretching</p>
+                        <p>• Yoga flow</p>
+                        <p>• Light walk</p>
+                    </div>
+                    <div class="day-duration">20 minutes</div>
+                </div>
+
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Friday</h4>
+                        <span class="day-focus">Full Body</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Burpees: 3 × 5-10</p>
+                        <p>• Mountain climbers</p>
+                        <p>• Jumping jacks</p>
+                    </div>
+                    <div class="day-duration">35 minutes</div>
+                </div>
+
+                <div class="day-card card">
+                    <div class="day-header">
+                        <h4>Weekend</h4>
+                        <span class="day-focus">Fun Activities</span>
+                    </div>
+                    <div class="day-activities">
+                        <p>• Hiking</p>
+                        <p>• Sports with friends</p>
+                        <p>• Swimming</p>
+                    </div>
+                    <div class="day-duration">60+ minutes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🌿 Wellness Guide</h3>
+                    <p>Your holistic companion for a balanced, healthy lifestyle. Embrace wellness in every aspect of your daily life.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Fitness Resources</h3>
+                    <p><a href="#cardio">Cardio Workouts</a></p>
+                    <p><a href="#strength">Strength Training</a></p>
+                    <p><a href="#flexibility">Flexibility</a></p>
+                    <p><a href="#routine">Weekly Routine</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Other Pages</h3>
+                    <p><a href="yoga.html">Yoga</a></p>
+                    <p><a href="food.html">Nutrition</a></p>
+                    <p><a href="meditation.html">Meditation</a></p>
+                    <p><a href="tips.html">Daily Tips</a></p>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="YouTube">📹</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Digital Health & Wellness Guide. Created with care for your wellbeing.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* Exercise Page Specific Styles */
+        body {
+            padding-top: 80px;
+        }
+
+        .page-hero {
+            background: var(--gradient-warm);
+            padding: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 80%, var(--primary-green) 1px, transparent 1px),
+                radial-gradient(circle at 80% 20%, var(--secondary-green) 1px, transparent 1px);
+            background-size: 60px 60px;
+            opacity: 0.1;
+        }
+
+        .page-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .page-subtitle {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: var(--medium-gray);
+        }
+
+        .fitness-visual {
+            margin-top: 2rem;
+        }
+
+        .exercise-icon {
+            width: 120px;
+            height: 120px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .dumbbell-icon {
+            width: 60px;
+            height: 20px;
+            background: white;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .dumbbell-icon::before,
+        .dumbbell-icon::after {
+            content: '';
+            position: absolute;
+            width: 15px;
+            height: 40px;
+            background: white;
+            border-radius: 8px;
+            top: -10px;
+        }
+
+        .dumbbell-icon::before {
+            left: -8px;
+        }
+
+        .dumbbell-icon::after {
+            right: -8px;
+        }
+
+        /* Exercise Categories */
+        .exercise-categories {
+            padding: 4rem 0;
+        }
+
+        .exercise-category {
+            padding: 2rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .category-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .category-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .cardio-icon {
+            background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+        }
+
+        .strength-icon {
+            background: linear-gradient(135deg, #4ECDC4, #44A08D);
+        }
+
+        .flexibility-icon {
+            background: linear-gradient(135deg, #A8E6CF, #88D8A3);
+        }
+
+        .heart-beat {
+            width: 30px;
+            height: 30px;
+            background: white;
+            transform: rotate(-45deg);
+            position: relative;
+        }
+
+        .heart-beat::before,
+        .heart-beat::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: white;
+            border-radius: 50%;
+            top: 0;
+        }
+
+        .heart-beat::before {
+            left: -15px;
+        }
+
+        .heart-beat::after {
+            top: -15px;
+            left: 0;
+        }
+
+        .muscle-flex {
+            width: 40px;
+            height: 50px;
+            background: white;
+            border-radius: 20px 20px 10px 10px;
+            position: relative;
+        }
+
+        .muscle-flex::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border-radius: 50%;
+            top: -5px;
+            left: 10px;
+        }
+
+        .stretch-pose {
+            width: 50px;
+            height: 40px;
+            background: white;
+            border-radius: 25px 25px 0 0;
+            position: relative;
+        }
+
+        .stretch-pose::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: white;
+            border-radius: 50%;
+            top: -15px;
+            left: 10px;
+        }
+
+        .category-description {
+            color: var(--medium-gray);
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
+        .exercise-list {
+            flex: 1;
+            margin-bottom: 2rem;
+        }
+
+        .exercise-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 1rem;
+            border: 1px solid var(--light-green);
+            border-radius: 10px;
+            margin-bottom: 0.5rem;
+            transition: var(--transition-smooth);
+        }
+
+        .exercise-item:hover {
+            background: var(--soft-gray);
+            transform: translateX(5px);
+        }
+
+        .exercise-info h4 {
+            margin-bottom: 0.3rem;
+            color: var(--primary-green);
+        }
+
+        .exercise-info p {
+            margin-bottom: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        .duration {
+            font-size: 0.8rem;
+            color: var(--medium-gray);
+            font-weight: 500;
+        }
+
+        .intensity-badge {
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: white;
+        }
+
+        .intensity-badge.low {
+            background: var(--sage-green);
+        }
+
+        .intensity-badge.medium {
+            background: var(--sunset-orange);
+        }
+
+        .intensity-badge.high {
+            background: #FF6B6B;
+        }
+
+        .category-benefits h5 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+
+        .category-benefits ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .category-benefits li {
+            padding: 0.2rem 0;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .category-benefits li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-green);
+            font-weight: bold;
+        }
+
+        /* Exercise Tips Accordion */
+        .exercise-tips {
+            background: var(--soft-gray);
+        }
+
+        .tips-accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            margin-bottom: 1rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .accordion-item input[type="radio"] {
+            display: none;
+        }
+
+        .accordion-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            background: white;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            font-weight: 500;
+            color: var(--primary-green);
+        }
+
+        .accordion-header:hover {
+            background: var(--warm-beige);
+        }
+
+        .accordion-arrow {
+            width: 0;
+            height: 0;
+            border-left: 8px solid transparent;
+            border-right: 8px solid transparent;
+            border-top: 8px solid var(--primary-green);
+            transition: var(--transition-smooth);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background: white;
+        }
+
+        .content-inner {
+            padding: 0 2rem 2rem;
+        }
+
+        .accordion-item input[type="radio"]:checked + .accordion-header .accordion-arrow {
+            transform: rotate(180deg);
+        }
+
+        .accordion-item input[type="radio"]:checked ~ .accordion-content {
+            max-height: 300px;
+        }
+
+        .accordion-item input[type="radio"]:checked + .accordion-header {
+            background: var(--gradient-primary);
+            color: white;
+        }
+
+        .accordion-item input[type="radio"]:checked + .accordion-header .accordion-arrow {
+            border-top-color: white;
+        }
+
+        /* Weekly Routine */
+        .routine-calendar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .day-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .day-header h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .day-focus {
+            display: inline-block;
+            padding: 0.3rem 1rem;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .day-activities {
+            text-align: left;
+            margin: 1.5rem 0;
+            padding: 1rem;
+            background: var(--soft-gray);
+            border-radius: 10px;
+        }
+
+        .day-activities p {
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .day-duration {
+            font-weight: 500;
+            color: var(--primary-green);
+            font-size: 1rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .exercise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .routine-calendar {
+                grid-template-columns: 1fr;
+            }
+
+            .accordion-header,
+            .content-inner {
+                padding: 1rem;
+            }
+
+            .exercise-item {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .intensity-badge {
+                align-self: flex-start;
+            }
+        }
+    </style>
+
+    <script>
+        // Mobile navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const navToggle = document.querySelector('.nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+
+            navToggle.addEventListener('click', function() {
+                navToggle.classList.toggle('active');
+                navMenu.classList.toggle('active');
+            });
+
+            // Close menu when clicking on a link
+            document.querySelectorAll('.nav-item a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.classList.remove('active');
+                    navMenu.classList.remove('active');
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
